@@ -1,0 +1,12 @@
+https://drivingschooljapan.jp/
+
+WordPress
+PHP
+MySQL
+Nginx
+jQuery
+React
+Google Tag Manager
+
+Title: Driving School Japan Official Site
+Description: This site is the official website of Driving School Japan, a driving school service operating in the Tokyo area. It offers personalized driving lessons for individuals seeking to obtain a Japanese driver's license or refresh their driving skills. The website provides information on available courses, instructor profiles, pricing, and contact details. Technical specifics about the frameworks or tools used to build the site are not publicly disclosed.

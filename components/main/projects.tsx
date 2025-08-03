@@ -70,7 +70,7 @@ export const Projects = () => {
             {/* Button content */}
             <span className="relative z-10 flex items-center gap-2">
               <span className="animate-pulse">
-                View More
+              もっと見る
               </span>
               <svg
                 width="20"

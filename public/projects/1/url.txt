@@ -1,0 +1,5 @@
+https://www.mitsubishi-fuso.com/ja/
+
+Title: Mitsubishi Fuso トラック・バス株式会社 公式サイト
+Description: This site is the official Japanese-language website of Mitsubishi Fuso Truck and Bus Corporation (MFTBC), a leading Japanese manufacturer of trucks, buses, and industrial engines. It offers information on their product lineup, including electric vehicles like the eCanter, telematics solutions such as Truckonnect, and digital services. The website also provides details on parts and services, company history, sustainability initiatives, and career opportunities. Technical specifics about the frameworks or tools used to build the site are not publicly disclosed.
+

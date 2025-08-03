@@ -1,0 +1,11 @@
+ https://www.nmsc.co.jp/
+
+Next.js
+Express
+MySQL
+WordPress
+jQuery
+Bootstrap
+
+Title: ニューマネジメントシステム株式会社 (New Management System Co., Ltd.) Official Site
+Description: This site is the official website of New Management System Co., Ltd., a Japanese IT company specializing in sales management software for the paint, high-pressure gas, and welding materials industries. It offers tailored solutions to improve operational efficiency, including inventory management, pricing, and customer support. The website provides product information, company overview, and contact details. Technical specifics about the frameworks or tools used to build the site are not publicly disclosed.

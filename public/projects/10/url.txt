@@ -1,0 +1,14 @@
+http://gt-nichiei.com/
+
+Title: GT‑Nichiei (日栄物産株式会社) Official Company Site
+
+Description: This site is the official website of Nichiei Bussan Co., Ltd., a Japanese distributor of frozen and bulk food products for cafeterias, restaurants, and welfare facilities in Gunma Prefecture. The site presents company information, product lines, and distribution systems. Technical details like the frameworks or tools used to build the site are not publicly stated.
+
+Vue.js
+tailwindcss
+PHP
+Axios
+Alpine.js
+UNPKG
+Apache
+jsDelivr

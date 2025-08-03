@@ -1,0 +1,12 @@
+https://www.kiyomasaseika.jp/
+
+Title: 清正製菓 (Kiyomasa Seika) Official Site
+Description: This site is the official website of Kiyomasa Seika Co., Ltd., a confectionery manufacturer in Kumamoto, Japan, producing local specialty sweets like “Gekka no Kumamoto‑jō” and “Asō Milk Manjū” . It provides company information, product catalog, news updates, store locations, and an online shop integration. Technical details about the frameworks or tools used to build the site are not publicly disclosed on the site itself—they appear to use a typical CMS or custom-built platform without obvious signature of frameworks .
+
+WordPress
+PHP
+MySQL
+Nginx
+jQuery
+GTM
+GRM

@@ -1,0 +1,13 @@
+https://withdom-architect.jp/
+
+Title: WITHDOM 建築設計 (WITHDOM Architect Design) Official Site
+Description: This site is the official website of WITHDOM 建築設計, a Japanese custom-home architectural design brand based in Fukuoka (with studios in Gifu, Nagano, Kagoshima, etc.). It showcases their high-performance, custom-built homes (“超高気密・高断熱・耐震・全館空調”), design philosophy, project examples, news/events, staff profiles, and media content including room tours and consultations
+
+WordPress
+Nginx
+MySQL
+PHP
+GSAP
+Yoast SEO
+GTM
+GFA

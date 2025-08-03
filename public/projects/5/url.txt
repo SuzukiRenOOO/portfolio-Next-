@@ -1,0 +1,12 @@
+https://ameblo.jp/
+
+
+Title: Ameba Blog (アメブロ) Official Site
+Description: This site is the official platform of Ameba Blog, a Japanese blogging and social networking service operated by CyberAgent. It enables users to create and share blogs, follow celebrities, and engage in online communities. The site is built using proprietary technologies developed by CyberAgent, tailored to support high traffic and interactive features .
+
+React
+Next.js
+Node.js
+Amazon Advertising
+Google Font API
+Rubicon Project

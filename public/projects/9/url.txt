@@ -1,0 +1,18 @@
+https://www.shinw.co.jp/
+
+
+Title: Shinwa Co., Ltd. Official Site
+Description: This site is the official corporate website of Shinwa Co., Ltd., a Japanese engineering and manufacturing company specializing in metal joining, welding, and thermal spraying equipment and solutions for various industrial sectors . The website delivers company profiles, business lines, investor relations, and contact details. Technical specifics like the frameworks or backend systems used are not disclosed publicly on the site.
+
+
+WordPress
+Tailwindcss
+PHP
+MySQL
+GTM
+GRT
+Apache
+cdnjs
+GFA
+Yoast SEO
+jQuery

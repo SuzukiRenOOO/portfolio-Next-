@@ -20,7 +20,7 @@ export default function ResumePage() {
               フルスタックWeb3開発者
             </p>
             <div className="flex justify-center space-x-6 text-gray-400">
-              <span>📧 morimuradin@gmail.com</span>
+              <span>📧 stone.kss.kch@gmail.com</span>
               <span>📍 仙台、宮城、日本</span>
               <span>🎂 1994-02-03</span>
             </div>
@@ -268,7 +268,7 @@ export default function ResumePage() {
             </h2>
             <div className="flex justify-center space-x-8 text-gray-300">
               <div>
-                <p>morimuradin@gmail.com</p>
+                <p>stone.kss.kch@gmail.com</p>
               </div>
               <div>
                 <p className="font-semibold">Location</p>

@@ -1,0 +1,11 @@
+http://pgdesign.com/
+
+WordPress
+jWuery
+Apache
+MySQL
+PHP
+
+
+Title: p+g design Official Site
+Description: This site is the official website of p+g design, a Japanese company specializing in colorful and pop-style silicone products such as coin purses, pouches, and pen cases. It showcases their product lineup, brand philosophy, and collaborations. The website is built using a custom CMS developed by PG Design Inc. to support their brand identity and e-commerce needs.

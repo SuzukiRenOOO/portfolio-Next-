@@ -1,0 +1,12 @@
+https://hokuto-yamamoritai.org/
+
+Title: 北杜山守隊 (Hokuto Yamamor i‑tai) Official Site
+Description: This site is the official web presence of the nonprofit organization Hokuto Yamamor i‑tai, focused on mountain trail maintenance and conservation in Hokuto City, Yamanashi Prefecture. It promotes volunteer trail restoration, workshops, nature observation events, and stewardship of the Southern Alps UNESCO Eco Park.No visible information on specific frameworks or development tools is publicly disclosed.
+
+WordPress
+MySQL
+PHP
+Bootstrap
+Nginx
+GTM
+JQuery

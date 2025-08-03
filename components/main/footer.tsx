@@ -8,7 +8,7 @@ export const Footer = () => {
     <footer className="w-full px-2 py-6 bg-gradient-to-t from-[#181a23] via-[#23233b] to-transparent border-t-2 border-cyan-400/20 shadow-[0_-2px_32px_0_rgba(0,212,255,0.10)] flex flex-col items-center">
       <div className="flex flex-row flex-wrap items-center justify-center gap-8 mb-2">
         <Link
-          href="mailto:morimuradin@gmail.com"
+          href="mailto:stone.kss.kch@gmail.com"
           className="group flex items-center gap-2 text-cyan-300 hover:text-white transition-all duration-300 text-lg font-semibold drop-shadow-glow"
         >
           {/* No icon, just the link */}
@@ -30,11 +30,11 @@ export const Footer = () => {
           <span className="hidden sm:inline">View CV</span> */}
         </Link>
         <Link
-          href="/contact"
+          href="/接触"
           className="group flex items-center gap-2 text-cyan-300 hover:text-white transition-all duration-300 text-lg font-semibold drop-shadow-glow"
         >
           {/* <FaUser className="text-2xl group-hover:animate-bounce" />
-          <span className="hidden sm:inline">Contact</span> */}
+          <span className="hidden sm:inline">接触</span> */}
         </Link>
       </div>
       <div className="w-full flex justify-center">
