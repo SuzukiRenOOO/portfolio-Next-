@@ -1,0 +1,45 @@
+"use client";
+
+import { SparklesIcon } from "@heroicons/react/24/solid";
+import Image from "next/image";
+
+export const HeroContent = () => {
+  return (
+    <div className="flex flex-row items-center justify-center px-20 mt-40 w-full z-[20]">
+      <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
+        <div className="Welcome-box py-[8px] px-[7px] border border-[#7042f88b] opacity-[0.9]]">
+          <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
+          <h1 className="Welcome-text text-[13px]">
+            ブロックチェーン開発者ポートフォリオ
+          </h1>
+        </div>
+
+        <div className="flex flex-col gap-6 mt-6 text-6xl text-bold text-white max-w-[600px] w-auto h-auto">
+          <span>
+            最高の{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
+              プロジェクト
+            </span>{" "}
+            体験を提供します。
+          </span>
+        </div>
+
+        <p className="text-lg text-gray-400 my-5 max-w-[600px]">
+          私はフルスタックおよびブロックチェーンソフトウェアエンジニアで、ウェブサイト、モバイルアプリ、DeFi、DEX、DAO、NFT、そして各種ソフトウェア開発の経験があります。ぜひ私のプロジェクトやスキルをご覧ください。
+        </p>
+        
+      </div>
+
+      <div className="w-full h-full flex justify-center items-center">
+        <Image
+          src="/hero-bg.svg"
+          alt="work icons"
+          height={650}
+          width={650}
+          draggable={false}
+          className="select-none"
+        />
+      </div>
+    </div>
+  );
+};
